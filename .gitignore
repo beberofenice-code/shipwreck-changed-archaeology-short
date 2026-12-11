@@ -1,0 +1,6 @@
+node_modules/
+.remotion-bundle/
+out/
+*.wav
+*.mp4
+.DS_Store
